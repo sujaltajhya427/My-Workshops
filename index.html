@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSphere | Student Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Website header and logo -->
+    <header class="site-header" id="home">
+        <div class="container header-content">
+            <a class="logo" href="#home">Edu<span>Sphere</span></a>
+
+            <!-- Main navigation links -->
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Welcome section -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</p>
+                <h1>Learn something new. <span>Every day.</span></h1>
+                <p>Explore useful study materials, programming resources and learning content made for students.</p>
+                <a class="primary-button" href="#courses">Explore courses</a>
+            </div>
+            <figure class="hero-image">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
+                     alt="Student working on a laptop at a desk">
+                <figcaption>Make learning part of your everyday routine.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Main page layout: content on left and sidebar on the right -->
+        <div class="page-layout">
+            <div class="main-content">
+
+                <!-- Courses section -->
+                <section id="courses" class="content-section">
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">START LEARNING</p>
+                            <h2>Popular courses</h2>
+                        </div>
+                        <a href="#resources">View resources ↓</a>
+                    </div>
+
+                    <!-- using CSS Grid to arrange course cards -->
+                    <div class="course-grid">
+                        <article class="course-card">
+                            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80"
+                                 alt="Code displayed on a computer screen">
+                            <div class="card-body">
+                                <span class="tag">Programming</span>
+                                <h3>Introduction to Python</h3>
+                                <p>Learn variables, conditions, loops and functions with simple examples.</p>
+                                <a href="https://www.python.org/about/gettingstarted/" target="_blank" rel="noopener">Start learning ↗</a>
+                            </div>
+                        </article>
+
+                        <article class="course-card">
+                            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=700&q=80"
+                                 alt="Web development workspace with a laptop">
+                            <div class="card-body">
+                                <span class="tag">Web development</span>
+                                <h3>HTML and CSS Basics</h3>
+                                <p>Understand webpage structure, styling, layouts and responsive design.</p>
+                                <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">Start learning ↗</a>
+                            </div>
+                        </article>
+
+                        <article class="course-card">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80"
+                                 alt="Computer hardware circuit board">
+                            <div class="card-body">
+                                <span class="tag">Computer science</span>
+                                <h3>Computer Fundamentals</h3>
+                                <p>Explore computer components, operating systems and basic networking.</p>
+                                <a href="https://www.geeksforgeeks.org/computer-science-fundamentals/" target="_blank" rel="noopener">Start learning ↗</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Study resources section -->
+                <section id="resources" class="content-section">
+                    <p class="eyebrow">USEFUL MATERIALS</p>
+                    <h2>Study resources</h2>
+                    <div class="resource-list">
+                        <article class="resource-item">
+                            <div class="resource-icon" aria-hidden="true">📘</div>
+                            <div>
+                                <h3>Programming notes</h3>
+                                <p>Review basic programming concepts and examples.</p>
+                                <a href="https://www.w3schools.com/python/" target="_blank" rel="noopener">Read Python tutorials ↗</a>
+                            </div>
+                        </article>
+                        <article class="resource-item">
+                            <div class="resource-icon" aria-hidden="true">💻</div>
+                            <div>
+                                <h3>Web development guide</h3>
+                                <p>Practise HTML elements, CSS properties and page layouts.</p>
+                                <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">Read HTML tutorials ↗</a>
+                            </div>
+                        </article>
+                        <article class="resource-item">
+                            <div class="resource-icon" aria-hidden="true">🧠</div>
+                            <div>
+                                <h3>Problem-solving practice</h3>
+                                <p>Improve your logical thinking through coding exercises.</p>
+                                <a href="https://www.hackerrank.com/domains/python" target="_blank" rel="noopener">Practise coding ↗</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Multimedia section: HTML5 video and audio -->
+                <section id="media" class="content-section">
+                    <p class="eyebrow">LEARN IN DIFFERENT WAYS</p>
+                    <h2>Multimedia learning</h2>
+                    <div class="media-grid">
+                        <article class="media-card">
+                            <h3>Learning video</h3>
+                            <p>Watch this sample video using the built-in video controls.</p>
+                            <video controls preload="metadata" poster="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80">
+                                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                                Your browser does not support the video element.
+                            </video>
+                            <p class="media-note">Sample HTML5 video demonstrating video playback.</p>
+                        </article>
+
+                        <article class="media-card">
+                            <h3>Audio learning</h3>
+                            <p>Use the audio player to listen to a sample audio clip.</p>
+                            <div class="audio-icon" aria-hidden="true">🎧</div>
+                            <audio controls preload="metadata">
+                                <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+                                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                                Your browser does not support the audio element.
+                            </audio>
+                            <p class="media-note">Sample audio demonstrating the HTML5 audio element.</p>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar contains secondary information -->
+            <aside class="sidebar">
+                <section class="side-card">
+                    <p class="eyebrow">STUDENT CORNER</p>
+                    <h2>Study tips</h2>
+                    <ul class="tips-list">
+                        <li>Make a simple weekly study plan.</li>
+                        <li>Take short breaks while studying.</li>
+                        <li>Practise coding regularly.</li>
+                        <li>Revise your notes every week.</li>
+                    </ul>
+                </section>
+
+                <section class="side-card announcement">
+                    <p class="eyebrow">NOTICE BOARD</p>
+                    <h2>Latest update</h2>
+                    <p><strong>Workshop reminder</strong></p>
+                    <p>Remember to complete your weekly practical tasks and keep your work organised.</p>
+                </section>
+
+                <section class="side-card">
+                    <p class="eyebrow">QUICK LINKS</p>
+                    <h2>Useful websites</h2>
+                    <ul class="quick-links">
+                        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a></li>
+                        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+                        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer with contact and copyright information -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a class="logo footer-logo" href="#home">Edu<span>Sphere</span></a>
+                <p>A simple place to discover, learn and grow.</p>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <p>Email: edusphere@example.com</p>
+                <p>Contact.no: 061-348567, +977 9812345678</p>
+                <p>Student Learning Resource Platform</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 EduSphere. Sujal Tajhya.</p>
+    </footer>
+
+</body>
+</html>
